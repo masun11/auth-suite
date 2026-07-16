@@ -1,0 +1,38 @@
+{
+    "name": "bytecrunch/auth-suite",
+    "description": "Reusable authentication + authorization (Spatie Permission + Filament Shield) + activity log + Filament SPA dashboard package.",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": "^8.2",
+        "illuminate/support": "^11.0|^12.0",
+        "filament/filament": "^3.3",
+        "bezhansalleh/filament-shield": "^3.3",
+        "spatie/laravel-permission": "^6.0",
+        "spatie/laravel-activitylog": "^4.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^9.0|^10.0",
+        "phpunit/phpunit": "^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Bytecrunch\\AuthSuite\\": "src/",
+            "Bytecrunch\\AuthSuite\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Bytecrunch\\AuthSuite\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Bytecrunch\\AuthSuite\\AuthSuiteServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
